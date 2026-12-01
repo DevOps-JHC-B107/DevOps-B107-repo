@@ -11,3 +11,5 @@ AWS & DevOps @20000 /-
 Gen AI @25000/-
 
 This is New Code - Requires Approval From atleast 1 Member Before Merge the code with Main Branch
+
+Thank you All..
