@@ -1,2 +1,4 @@
-Hello All\
-how are you
+#!/bin/bash
+yum install httpd -y
+systemctl start httpd
+chkconfig httpd on
